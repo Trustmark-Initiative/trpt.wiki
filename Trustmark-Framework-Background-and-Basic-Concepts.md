@@ -1,5 +1,7 @@
 > This page is part of the [TRPT User Guide](https://github.com/Trustmark-Initiative/trpt/wiki).
 
+> **NOTE**: The TRPT is not yet ready for operational use. We expect to release TRPT 1.0 for operational use in early 2021.
+
 ***
 
 The [_Georgia Tech Research Institute (GTRI)_](https://gtri.gatech.edu/) began developing the _trustmark framework_ in 2013 under an NSTIC pilot grant from the [National Institute for Standards and Technology (NIST)](https://www.nist.gov/). In the years since then, we have made substantial progress in developing the framework and conducting demonstrations and pilot projects with it. This page describes the basic motivation for the trustmark framework and also introduces its basic concepts.

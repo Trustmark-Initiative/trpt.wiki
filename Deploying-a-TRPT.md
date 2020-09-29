@@ -1,5 +1,7 @@
 > This page is part of the [TRPT User Guide](https://github.com/Trustmark-Initiative/trpt/wiki).
 
+> **NOTE**: The TRPT is not yet ready for operational use. We expect to release TRPT 1.0 for operational use in early 2021.
+
 ***
 
 The [_Trustmark Relying Party Tool_ (TRPT)](https://github.com/Trustmark-Initiative/trpt) is an open source software tool that can be used by system administrators to manage the trust relationships between their own information sharing systems and the information sharing systems of their partner organizations. You can deploy an instance of the TRPT at a public-facing location or on an intranet, for use by multiple users within a single organization or across multiple organizations. You can also deploy a TRPT for personal, non-public use on a workstation or laptop.

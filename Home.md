@@ -6,3 +6,5 @@
 1. [Managing Organizations](organizations)
 1. [Managing Trustmark Binding Registries](TBR)
 1. [Managing Systems](systems)
+1. [Managing Clients](clients)
+
